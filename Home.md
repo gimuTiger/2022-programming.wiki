@@ -20,4 +20,4 @@ Welcome to the 2022-programming wiki!
 * 유니티
     * [학습 프로젝트](https://github.com/gimuTiger/2022-programming/tree/main/%ED%95%99%EC%8A%B5%20%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8)
     * [최종 게임 프로젝트](https://github.com/gimuTiger/2022-programming/tree/main/%EA%B2%8C%EC%9E%84%20%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8/PlasticRunner)
-* 깃허브
+* [깃허브](https://github.com/gimuTiger/2022-programming/tree/main/%EA%B9%83%ED%97%88%EB%B8%8C%20%ED%95%99%EC%8A%B5)
